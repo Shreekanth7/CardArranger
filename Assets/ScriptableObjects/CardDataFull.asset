@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b79ffc5785e241f9a7c4c7f82d9c0068, type: 3}
+  m_Name: CardDataFull
+  m_EditorClassIdentifier: 
+  cards:
+  - cardCode: HA
+    cardSprite: {fileID: 21300000, guid: ed269aa412cb7ed40b29493199ad3007, type: 3}
+  - cardCode: H7
+    cardSprite: {fileID: 21300000, guid: de9091a215bea9243862b604bd0ee470, type: 3}
+  - cardCode: S4
+    cardSprite: {fileID: 21300000, guid: 9efbf95d9eb385e41bbd19a7c730d1c4, type: 3}
+  - cardCode: C7
+    cardSprite: {fileID: 21300000, guid: 88eb037686a6c614ea950eaf5af111fc, type: 3}
+  - cardCode: SJ
+    cardSprite: {fileID: 21300000, guid: 88b3a6d149511d040968e4a2cd47f02d, type: 3}
+  - cardCode: S7
+    cardSprite: {fileID: 21300000, guid: d623f820ca2f4f14fa8a6dcae6479013, type: 3}
+  - cardCode: C2
+    cardSprite: {fileID: 21300000, guid: fdbedebaae72d2d408df43082a335f06, type: 3}
+  - cardCode: SQ
+    cardSprite: {fileID: 21300000, guid: 87d8ffaab39fc764b91ddb43afed714e, type: 3}
+  - cardCode: H8
+    cardSprite: {fileID: 21300000, guid: d0e85e4cb3be7084099b88ab19639ac1, type: 3}
+  - cardCode: S8
+    cardSprite: {fileID: 21300000, guid: 7f6407c6e86c44442b2f54c829af00e9, type: 3}
+  - cardCode: D5
+    cardSprite: {fileID: 21300000, guid: 74cb7f0399b175d4b86813bb049de742, type: 3}
+  - cardCode: DK
+    cardSprite: {fileID: 21300000, guid: def79ff764dbaac44b1d4ef004c53080, type: 3}
+  - cardCode: D10
+    cardSprite: {fileID: 21300000, guid: c5d80b17655753e479c18c5665720f47, type: 3}
+  - cardCode: HQ
+    cardSprite: {fileID: 21300000, guid: 9fbe098e608228246a13dbe3b0b74a64, type: 3}
+  - cardCode: CJ
+    cardSprite: {fileID: 21300000, guid: b95f2803d6814864daff44c4550c9138, type: 3}
+  - cardCode: H6
+    cardSprite: {fileID: 21300000, guid: 7345bbd0f50627343b617d117fdc627c, type: 3}
+  - cardCode: C4
+    cardSprite: {fileID: 21300000, guid: 430fd329d370b2c4d8f4d5d8252077c2, type: 3}
+  - cardCode: D7
+    cardSprite: {fileID: 21300000, guid: 776ec95e33c34a84197708f8b729ff76, type: 3}
+  - cardCode: D4
+    cardSprite: {fileID: 21300000, guid: d37a654b53eeec14a884f3188b03c88a, type: 3}
+  - cardCode: H5
+    cardSprite: {fileID: 21300000, guid: 4e842609f3c3a6142b68f87d051abfaf, type: 3}
+  - cardCode: C10
+    cardSprite: {fileID: 21300000, guid: 1f9feb9d365a9bc4aa2eac0234f5f317, type: 3}
+  - cardCode: D9
+    cardSprite: {fileID: 21300000, guid: dec87a5843f2a904180b9d49e8de3982, type: 3}
+  - cardCode: D8
+    cardSprite: {fileID: 21300000, guid: 216ecba7c63416a479799c1d51c1e0b6, type: 3}
+  - cardCode: C9
+    cardSprite: {fileID: 21300000, guid: 8299ebc88be589748a22d91d5c7121e9, type: 3}
